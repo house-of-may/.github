@@ -6,8 +6,4 @@ House of May LLC is based in California. It builds, publishes, and operates a sm
 
 New ventures are announced as they launch.
 
-**Contact**  
-General: hello@houseofmay.co  
-Press and partnerships: press@houseofmay.co
-
 Website: [houseofmay.co](https://houseofmay.co)
